@@ -5687,6 +5687,10 @@
                     Binding="https://www.apereo.org/cas/protocol/login"
                     Location="https://iasevents.hkust.edu.hk/"
                     index="1391"/>
+            <AssertionConsumerService
+                    Binding="https://www.apereo.org/cas/protocol/login"
+                    Location="https://sen2.hkust.edu.hk/"
+                    index="1392"/>
             <SingleLogoutService
                     Binding="https://www.apereo.org/cas/protocol/logout"
                     Location="urn:mace:shibboleth:profile:CAS:logout"/>
