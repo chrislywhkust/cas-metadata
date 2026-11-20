@@ -5691,6 +5691,10 @@
                     Binding="https://www.apereo.org/cas/protocol/login"
                     Location="https://sen2.hkust.edu.hk/"
                     index="1392"/>
+            <AssertionConsumerService
+                    Binding="https://www.apereo.org/cas/protocol/login"
+                    Location="https://dasc.hkust.edu.hk/"
+                    index="1393"/>
             <SingleLogoutService
                     Binding="https://www.apereo.org/cas/protocol/logout"
                     Location="urn:mace:shibboleth:profile:CAS:logout"/>
@@ -6891,192 +6895,188 @@
                     index="40"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://dasc.hkust.edu.hk/"
+                    Location="http://envf.ust.hk/"
                     index="41"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="http://envf.ust.hk/"
+                    Location="https://eqc-uat.ust.hk/"
                     index="42"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://eqc-uat.ust.hk/"
+                    Location="http://jcsccp.hk/"
                     index="43"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="http://jcsccp.hk/"
+                    Location="https://register.cle.hkust.edu.hk/"
                     index="44"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://register.cle.hkust.edu.hk/"
+                    Location="https://eqc.ust.hk/"
                     index="45"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://eqc.ust.hk/"
+                    Location="https://cra.hkust.edu.hk/"
                     index="46"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://cra.hkust.edu.hk/"
+                    Location="https://ceweb.hkust.edu.hk/"
                     index="47"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://ceweb.hkust.edu.hk/"
+                    Location="https://jcsccp.hk/"
                     index="48"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://jcsccp.hk/"
+                    Location="https://earthhk.hkust.edu.hk/"
                     index="49"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://earthhk.hkust.edu.hk/"
+                    Location="http://17dsbs-reg.ust.hk/"
                     index="50"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="http://17dsbs-reg.ust.hk/"
+                    Location="https://usthing.xyz/"
                     index="51"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://usthing.xyz/"
+                    Location="https://archives.hkust.edu.hk/"
                     index="52"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://archives.hkust.edu.hk/"
+                    Location="https://cfp.ust.hk/"
                     index="53"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://cfp.ust.hk/"
+                    Location="https://cfp.hkust.edu.hk/"
                     index="54"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://cfp.hkust.edu.hk/"
+                    Location="https://envf.ust.hk/"
                     index="55"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://envf.ust.hk/"
+                    Location="https://17dsbs-reg.hkust.edu.hk/"
                     index="56"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://17dsbs-reg.hkust.edu.hk/"
+                    Location="https://intranet-lifs.hkust.edu.hk/"
                     index="57"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://intranet-lifs.hkust.edu.hk/"
+                    Location="https://drap.hkust.edu.hk/"
                     index="58"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://drap.hkust.edu.hk/"
+                    Location="https://zenglab.hkust.edu.hk/"
                     index="59"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://zenglab.hkust.edu.hk/"
+                    Location="https://qianlab.ust.hk/"
                     index="60"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://qianlab.ust.hk/"
+                    Location="https://qianlab.hkust.edu.hk/"
                     index="61"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://qianlab.hkust.edu.hk/"
+                    Location="https://particle-physics.hkust.edu.hk/"
                     index="62"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://particle-physics.hkust.edu.hk/"
+                    Location="https://aesc.hkust.edu.hk/"
                     index="63"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://aesc.hkust.edu.hk/"
+                    Location="https://ost.hkust.edu.hk/"
                     index="64"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://ost.hkust.edu.hk/"
+                    Location="https://physics.hkust.edu.hk/"
                     index="65"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://physics.hkust.edu.hk/"
+                    Location="https://recruitment-physics.hkust.edu.hk/"
                     index="66"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://recruitment-physics.hkust.edu.hk/"
+                    Location="https://polymer-physics.hkust.edu.hk/"
                     index="67"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://polymer-physics.hkust.edu.hk/"
+                    Location="https://stm-lab-physics.hkust.edu.hk/"
                     index="68"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://stm-lab-physics.hkust.edu.hk/"
+                    Location="https://seminars-physics.hkust.edu.hk/"
                     index="69"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://seminars-physics.hkust.edu.hk/"
+                    Location="https://statistical-physics.hkust.edu.hk/"
                     index="70"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://statistical-physics.hkust.edu.hk/"
+                    Location="https://demonstration-physics.hkust.edu.hk/"
                     index="71"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://demonstration-physics.hkust.edu.hk/"
+                    Location="https://feisunlab.hkust.edu.hk/"
                     index="72"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://feisunlab.hkust.edu.hk/"
+                    Location="https://msphy.hkust.edu.hk/"
                     index="73"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://msphy.hkust.edu.hk/"
+                    Location="https://amc.hkust.edu.hk/"
                     index="74"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://amc.hkust.edu.hk/"
+                    Location="https://lbnx13.ust.hk/"
                     index="75"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://lbnx13.ust.hk/"
+                    Location="https://alumpre.hkust.edu.hk/"
                     index="76"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://alumpre.hkust.edu.hk/"
+                    Location="https://ISD-SRLab.hkust.edu.hk/"
                     index="77"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://ISD-SRLab.hkust.edu.hk/"
+                    Location="https://bimgis-uat.ust.hk/"
                     index="78"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://bimgis-uat.ust.hk/"
+                    Location="https://ssti.hkust.edu.hk/"
                     index="79"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://ssti.hkust.edu.hk/"
+                    Location="https://coastwin.hkust.edu.hk/"
                     index="80"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://coastwin.hkust.edu.hk/"
+                    Location="https://iam-api.staging.interfolio.com/"
                     index="81"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://iam-api.staging.interfolio.com/"
+                    Location="https://isd.hkust.edu.hk/"
                     index="82"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://isd.hkust.edu.hk/"
+                    Location="http://iaoc-dev.ust.hk/"
                     index="83"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="http://iaoc-dev.ust.hk/"
+                    Location="https://iaoc-dev.ust.hk/"
                     index="84"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://iaoc-dev.ust.hk/"
+                    Location="https://tickatlab-test.ust.hk/"
                     index="85"/>
             <AssertionConsumerService
                     Binding="https://www.apereo.org/cas/protocol/login"
-                    Location="https://tickatlab-test.ust.hk/"
-                    index="86"/>
-            <AssertionConsumerService
-                    Binding="https://www.apereo.org/cas/protocol/login"
                     Location="https://labzero.hkust.edu.hk/"
-                    index="87"/>
+                    index="86"/>
             <SingleLogoutService
                     Binding="https://www.apereo.org/cas/protocol/logout"
                     Location="urn:mace:shibboleth:profile:CAS:logout"/>
