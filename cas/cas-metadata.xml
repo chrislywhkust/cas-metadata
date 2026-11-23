@@ -5695,6 +5695,10 @@
                     Binding="https://www.apereo.org/cas/protocol/login"
                     Location="https://dasc.hkust.edu.hk/"
                     index="1393"/>
+            <AssertionConsumerService
+                    Binding="https://www.apereo.org/cas/protocol/login"
+                    Location="https://aro-dca-dev.hkust.edu.hk/"
+                    index="1394"/>
             <SingleLogoutService
                     Binding="https://www.apereo.org/cas/protocol/logout"
                     Location="urn:mace:shibboleth:profile:CAS:logout"/>
