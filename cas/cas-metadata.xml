@@ -5999,6 +5999,10 @@
                     Binding="https://www.apereo.org/cas/protocol/login"
                     Location="https://wcupf2026.com/"
                     index="70"/>
+            <AssertionConsumerService
+                    Binding="https://www.apereo.org/cas/protocol/login"
+                    Location="https://clct.hkust.edu.hk/"
+                    index="71"/>
             <SingleLogoutService
                     Binding="https://www.apereo.org/cas/protocol/logout"
                     Location="urn:mace:shibboleth:profile:CAS:logout"/>
