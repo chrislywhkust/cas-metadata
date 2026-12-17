@@ -7085,6 +7085,10 @@
                     Binding="https://www.apereo.org/cas/protocol/login"
                     Location="https://labzero.hkust.edu.hk/"
                     index="86"/>
+            <AssertionConsumerService
+                    Binding="https://www.apereo.org/cas/protocol/login"
+                    Location="https://daointranet-dev.hkust.edu.hk/"
+                    index="87"/>
             <SingleLogoutService
                     Binding="https://www.apereo.org/cas/protocol/logout"
                     Location="urn:mace:shibboleth:profile:CAS:logout"/>
